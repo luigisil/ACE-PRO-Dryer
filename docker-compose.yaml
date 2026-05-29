@@ -1,0 +1,15 @@
+services:
+  dryer-panel:
+    build: .
+    ports:
+      - "9393:9393"
+    environment:
+      - PRINTER_IP=192.168.1.117 #Insert here your printer IP
+    restart: always
+
+
+
+
+
+
+
