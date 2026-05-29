@@ -15,22 +15,10 @@ A simple web interface to control and monitor the filament dryers of the **Anycu
 
 The easiest way to run the ACE PRO Dryer Panel is by using Docker Compose. 
 
-### 1. Repository Structure
-Make sure your files are organized as follows on your hosting machine (e.g., your home server):
-```text
-acepro/
-│
-├── app/
-│   ├── app.py
-│   └── index.html
-│
-├── Dockerfile
-└── docker-compose.yaml
-
-### 2. Configuration (docker-compose.yaml)
+### 1. Configuration (docker-compose.yaml)
 Create or edit your docker-compose.yaml file. You only need to change the PRINTER_IP environment variable to match your 3D printer's local IP address
 
-### 3.Running the Dashboard
+### 2.Running the Dashboard
 Navigate to your project directory (acepro) in your terminal and run the following command to build and start the container in detached mode:
 
 docker compose up -d --build
